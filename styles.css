@@ -1,0 +1,136 @@
+/* -------- RESET -------- */
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  font-family: "Poppins", sans-serif;
+  background:#f5f1ea;
+  color:#3f3a37;
+  min-height:100vh;
+}
+
+/* -------- HEADER -------- */
+
+header{
+  text-align:center;
+  padding:40px 20px 30px;
+  background:#f0e8dd;
+  border-bottom:1px solid #e2d7c9;
+}
+
+header h1{
+  font-weight:600;
+  letter-spacing:1px;
+  margin-bottom:18px;
+  color:#2f3a34;
+}
+
+/* -------- BUSCADOR -------- */
+
+#searchInput{
+  width:320px;
+  max-width:100%;
+  padding:12px 18px;
+  border-radius:30px;
+  border:1px solid #d9cfc2;
+  outline:none;
+  font-size:0.95rem;
+  background:#fffdf9;
+  transition:0.2s;
+  margin-right: 30px;
+}
+
+#searchInput:focus{
+  border-color:#5f7a6d;
+  box-shadow:0 0 0 2px rgba(95,122,109,0.15);
+}
+
+/* -------- GRID TARJETAS -------- */
+
+.card-container{
+  max-width:1100px;
+  margin:auto;
+  padding:40px 30px;
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+  gap:25px;
+}
+
+/* -------- TARJETAS -------- */
+
+.card{
+  background:#fffdf9;
+  border-radius:14px;
+  padding:22px;
+  border:1px solid #e7ded2;
+  cursor:pointer;
+  transition:all .25s ease;
+}
+
+.card h2{
+  font-size:1.25rem;
+  font-weight:500;
+  margin-bottom:10px;
+  color:#2f3a34;
+}
+
+.card p{
+  font-size:0.9rem;
+  line-height:1.5;
+  color:#6d645d;
+}
+
+/* hover moderno */
+
+.card:hover{
+  transform:translateY(-6px);
+  border-color:#cfc2b4;
+  box-shadow:0 8px 20px rgba(0,0,0,0.08);
+}
+
+/* -------- DETALLE -------- */
+
+.detalle{
+  max-width:750px;
+  margin:80px auto;
+  padding:45px;
+  background:#fffdf9;
+  border-radius:16px;
+  border:1px solid #e7ded2;
+  box-shadow:0 10px 25px rgba(0,0,0,0.08);
+}
+
+.detalle h1{
+  font-size:2rem;
+  font-weight:600;
+  margin-bottom:20px;
+  color:#2f3a34;
+}
+
+.detalle p{
+  font-size:1rem;
+  line-height:1.7;
+  color:#5f5852;
+}
+
+/* -------- RESPONSIVE -------- */
+
+@media (max-width:600px){
+
+  header{
+    padding:30px 15px;
+  }
+
+  header h1{
+    font-size:1.6rem;
+  }
+
+  .card-container{
+    padding:25px;
+  }
+
+}

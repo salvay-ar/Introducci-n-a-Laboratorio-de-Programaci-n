@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Tu Próximo Café</title>
+  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <header>
+    <h1>☕ Tu Próximo Café ☕</h1>
+
+    <input type="text" id="searchInput" placeholder="Buscar tipo de café...">
+
+       <label for="intensidad">Intensidad</label>
+        <input type="range" id="intensidad" min="1" max="5" step="1" value="5">
+       <label for="dulzura">Dulzura</label>
+        <input type="range" id="dulzura" min="1" max="5" step="1" value="5">
+       <label for="leche">Leche</label>       
+        <input type="range" id="leche" min="1" max="3" step="1" value="3">
+
+  </header>
+
+  <main class="card-container" id="cardContainer"></main>
+
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
